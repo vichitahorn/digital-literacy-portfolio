@@ -1,2 +1,19 @@
-# digital-literacy-portfolio
-My Digital Literacy &amp; AI course portfolio.
+# My Digital Literacy & AI Portfolio
+
+## About me
+Hi, I am Vichita Horn, a student studying [your major] at CADT. I am learning how to use AI tools and digital resources safely and effectively for my studies.
+
+## What I learned
+- How to verify AI output and delete false claims
+- How to write clear prompts for study and research
+- How to save and cite sources using Zotero
+- How to format text using basic Markdown
+- How to create and update a public repository on GitHub
+
+## Tools I used
+- Zotero: saved and cited sources
+- Gemini: helped draft initial structure
+- GitHub: hosted my portfolio repository
+
+## Contact
+- Connect with me on [LinkedIn](https://linkedin.com)
